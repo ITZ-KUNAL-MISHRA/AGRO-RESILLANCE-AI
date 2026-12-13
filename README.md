@@ -180,13 +180,13 @@ Before running the application, make sure you have the tools required by the pro
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone (https://github.com/ITZ-KUNAL-MISHRA/AGRO-RESILLANCE-AI)
 ```
 
 Open the project directory:
 
 ```bash
-cd YOUR_PROJECT_FOLDER
+cd Agro Resillance Ai
 ```
 
 Install the dependencies using the package manager specified by the project.
@@ -263,13 +263,13 @@ Theme: Climate Solution with AI
 
 Team Members:
 
-Team Member 1 — Role
+Rajnish kr mishra — Leader/All-Rounder
 
-Team Member 2 — Role
+Aaditya Nepal — 2nd-Leader/All-Rounder
 
-Team Member 3 — Role
+Ankit Gurung — Researcher
 
-Team Member 4 — Role
+Bibek Paudel — Cooder
 
 Replace these placeholders with your actual team members and responsibilities.
 
